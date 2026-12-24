@@ -2,7 +2,7 @@
    + Налаштувати конфігурацію через Pydantic Settings.
    + Налаштувати асинхронний SQLAlchemy.
    + Підключити MySQL.
-   - Налаштувати Alembic.
+   + Налаштувати Alembic.
    - Налаштувати логування.
    - Створити базову FastAPI application.
 2. Етап 2. Інтеграція SteamApis
